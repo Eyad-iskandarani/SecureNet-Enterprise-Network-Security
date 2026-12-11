@@ -57,11 +57,19 @@ Logical overview; access switches omitted for readability.
 - [Verification matrix](docs/verification.md)
 - [Security controls and limitations](docs/security.md)
 
-The original simulation and screenshot evidence are pending a pre-publication privacy and credential review. The documentation in this repository summarizes the submitted project; it is not an independently rerun test.
+- [Packet Tracer simulation (.pkt)](G01_PhaseII_SecureNet.pkt)
+
+The simulation is included. The full report and screenshot evidence remain pending a pre-publication privacy review. The documentation summarizes the submitted project; it is not an independently rerun test.
 
 ## Reproduce the lab
 
-Use Cisco Packet Tracer 8.x. Once the reviewed .pkt file is available, open it in Packet Tracer, inspect the interface and routing tables, and follow the verification matrix. Use a separate isolated lab for authentication captures, since Packet Tracer does not generate the required Kerberos/NTLM/TLS exchanges.
+1. Download [G01_PhaseII_SecureNet.pkt](G01_PhaseII_SecureNet.pkt) from the repository using GitHub's download option.
+2. Open the downloaded file in Cisco Packet Tracer 8.x.
+3. Inspect the topology, interfaces and routing tables.
+4. Follow the [verification matrix](docs/verification.md) to reproduce the simulation checks.
+5. Use a separate isolated lab for authentication captures, since Packet Tracer does not generate the required Kerberos/NTLM/TLS exchanges.
+
+Before public distribution, verify that the simulation contains only disposable lab credentials.
 
 ## Scope and limitations
 
