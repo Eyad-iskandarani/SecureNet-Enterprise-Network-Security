@@ -17,6 +17,12 @@ SecureNet connects a headquarters, a production plant and a supplier site using 
 
 ## Architecture
 
+### Packet Tracer implementation
+
+![SecureNet three-site network topology](SecureNet-Topology.png)
+
+### Logical topology
+
 ```mermaid
 flowchart TD
     ISP[Simulated ISP]
@@ -60,7 +66,7 @@ Logical overview; access switches omitted for readability.
 
 - [Packet Tracer simulation (.pkt)](G01_PhaseII_SecureNet.pkt)
 
-The simulation and a privacy-conscious technical report are included. The original academic report and raw credential-bearing evidence are retained separately. The topology screenshot is pending upload. The documentation summarizes the submitted project; it is not an independently rerun test.
+The simulation and a privacy-conscious technical report are included. The original academic report and raw credential-bearing evidence are retained separately. The Packet Tracer topology screenshot is embedded above. The documentation summarizes the submitted project; it is not an independently rerun test.
 
 ## Reproduce the lab
 
