@@ -50,6 +50,6 @@ Validate IPv6 connectivity from the plant office to the supplier using ping and 
 
 ## Evidence status
 
-The original report contains screenshots and configuration excerpts. Sanitized source evidence and the reviewed simulation file have not yet been added to this repository.
+The original report contains screenshots and configuration excerpts. The [Packet Tracer simulation](../G01_PhaseII_SecureNet.pkt) is available in the repository. Sanitized screenshots and original report evidence have not yet been added.
 
 Source: SecureNet full project report, sections 10–12.
