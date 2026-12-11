@@ -53,13 +53,14 @@ Logical overview; access switches omitted for readability.
 
 ## Documentation
 
+- [Technical project report (portfolio edition)](docs/project-report.md)
 - [Architecture and addressing](docs/architecture.md)
 - [Verification matrix](docs/verification.md)
 - [Security controls and limitations](docs/security.md)
 
 - [Packet Tracer simulation (.pkt)](G01_PhaseII_SecureNet.pkt)
 
-The simulation is included. The full report and screenshot evidence remain pending a pre-publication privacy review. The documentation summarizes the submitted project; it is not an independently rerun test.
+The simulation and a privacy-conscious technical report are included. The original academic report and raw credential-bearing evidence are retained separately. The topology screenshot is pending upload. The documentation summarizes the submitted project; it is not an independently rerun test.
 
 ## Reproduce the lab
 
